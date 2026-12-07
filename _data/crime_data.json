@@ -6,6 +6,75 @@
       "id": 1,
       "geometry": null,
       "properties": {
+        "incident_number": "LMPD26143393",
+        "date_reported": "Fri, 04 Dec 2026 13:25:00 GMT",
+        "date_occurred": "Tue, 25 Nov 2025 05:00:00 GMT",
+        "badge_id": "8544",
+        "offense_classification": "23 THEFT OTHER",
+        "offense_code_name": "THEFT OF MAIL MATTER 514.140 23265 23H",
+        "nibrs_code": "23H",
+        "nibrs_group_name": "A",
+        "was_offense_completed": "YES",
+        "lmpd_division": "6TH DIVISION",
+        "lmpd_beat": "624",
+        "location_category": "COMMERCIAL/OFFICE BUILDING",
+        "block_address": "5200 BLOCK BARDSTOWN RD",
+        "city": "LOUISVILLE",
+        "zip_code": "40291",
+        "ObjectId": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": null,
+      "properties": {
+        "incident_number": "LMPD26142768",
+        "date_reported": "Wed, 02 Dec 2026 22:07:00 GMT",
+        "date_occurred": "Tue, 02 Dec 2025 05:00:00 GMT",
+        "badge_id": "7632",
+        "offense_classification": "56 ALL OTHER OFFENSES",
+        "offense_code_name": "HARASSING COMMUNICATIONS 525.080 02402 90Z",
+        "nibrs_code": "90Z",
+        "nibrs_group_name": "B",
+        "was_offense_completed": "NO",
+        "lmpd_division": "5TH DIVISION",
+        "lmpd_beat": "525",
+        "location_category": "RESIDENCE/HOME",
+        "block_address": "900 BLOCK WINDHURST CT",
+        "city": "LOUISVILLE",
+        "zip_code": "40207",
+        "ObjectId": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": null,
+      "properties": {
+        "incident_number": "LMPD26142250",
+        "date_reported": "Tue, 01 Dec 2026 20:12:00 GMT",
+        "date_occurred": "Sat, 06 Dec 2025 05:00:00 GMT",
+        "badge_id": "8652",
+        "offense_classification": "29 FRAUD IMPERSONATION",
+        "offense_code_name": "THEFT OF IDENTITY OF ANOTHER WITHOUT CONSENT 514.160 23310 26C",
+        "nibrs_code": "26C",
+        "nibrs_group_name": "A",
+        "was_offense_completed": "YES",
+        "lmpd_division": "6TH DIVISION",
+        "lmpd_beat": "624",
+        "location_category": "RESIDENCE/HOME",
+        "block_address": "200 BLOCK GRANVIL DR",
+        "city": "LOUISVILLE",
+        "zip_code": "40218",
+        "ObjectId": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": null,
+      "properties": {
         "incident_number": "LMPD26140040",
         "date_reported": "Wed, 25 Nov 2026 16:16:00 GMT",
         "date_occurred": "Thu, 20 Nov 2025 05:00:00 GMT",
@@ -21,12 +90,12 @@
         "block_address": "600 BLOCK REVOLUTIONARY RD",
         "city": "LOUISVILLE",
         "zip_code": "40214",
-        "ObjectId": 1
+        "ObjectId": 4
       }
     },
     {
       "type": "Feature",
-      "id": 2,
+      "id": 5,
       "geometry": null,
       "properties": {
         "incident_number": "26139659",
@@ -44,7 +113,7 @@
         "block_address": "9900 BLOCK THIXTON LN",
         "city": "LOUISVILLE",
         "zip_code": "40291",
-        "ObjectId": 2
+        "ObjectId": 5
       }
     }
   ],
@@ -52,12 +121,12 @@
     "source": "Louisville Metro KY - LOJIC",
     "year": 2025,
     "dataset_id": "9de5b1d74b8140c5a99a40c613161fd4",
-    "fetched_at": "2026-11-30T17:40:12.972350",
-    "total_features": 70442,
+    "fetched_at": "2026-12-07T17:46:30.270552",
+    "total_features": 70449,
     "download_url": "https://opendata.arcgis.com/datasets/9de5b1d74b8140c5a99a40c613161fd4_0.geojson",
     "filtered": true,
     "days_included": 14,
-    "original_count": 70442,
-    "filtered_count": 2
+    "original_count": 70449,
+    "filtered_count": 5
   }
 }
